@@ -116,24 +116,6 @@ http://127.0.0.1:8000/
 
 ---
 
-## Screenshots
-
-### Home Page
-
-- Displays available job listings.
-- Users can browse jobs and apply online.
-
-### Employer Dashboard
-
-- Post new jobs.
-- View applications submitted by candidates.
-
-### Applications
-
-- Shows all applications received for posted jobs.
-
----
-
 ## Database
 
 - SQLite3
